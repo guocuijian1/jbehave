@@ -1,0 +1,6 @@
+#org.jbehave.core.embedder.StoryManager
+#Fri May 08 12:18:22 CST 2026
+total=132000
+stories/login.story=132000
+threadAverage=132000
+threads=1
